@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="48" viewBox="0 0 720 48" role="img" aria-label="Backend development, computer vision, keep exploring">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5A9FDB"/><stop offset="1" stop-color="#879BDA"/></linearGradient>
+    <clipPath id="typing"><rect x="0" y="0" width="720" height="48"><animate attributeName="width" from="0" to="720" dur="2.5s" fill="freeze" repeatCount="1"/></rect></clipPath>
+  </defs>
+  <g clip-path="url(#typing)"><text x="360" y="31" text-anchor="middle" fill="url(#ink)" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="19" font-weight="600" letter-spacing=".4">Backend Development · Computer Vision · Keep Exploring</text></g>
+</svg>
