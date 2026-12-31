@@ -6,21 +6,16 @@
 <h1 align="center">Hi, I'm Ziming ☁️</h1>
 
 <p align="center">
-  <img src="./assets/greeting.svg" width="520" alt="Backend Development · Computer Vision · Keep Exploring" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/zjzl120?tab=repositories"><img src="https://img.shields.io/badge/Repositories-68ACDF?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
-  <a href="https://github.com/zjzl120?tab=overview"><img src="https://img.shields.io/badge/GitHub-zjzl120-8C9DDC?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <img src="./assets/greeting.svg" width="520" alt="Go Backend · Computer Vision · Keep Exploring" />
 </p>
 
 ## 🌊 About me
 
-你好，我是 Ziming，一名对软件工程与计算机视觉感兴趣的开发者。
+你好，我是 Ziming，一名专注于 **Go 后端开发** 的开发者。
 
-- **Backend** · 关注 Java 后端开发、数据库与服务端工程实践。
-- **Vision & Robotics** · 探索 ROS 2、OpenCV 与机器人视觉感知。
-- **Engineering** · 喜欢用 Linux、Git 和 Docker 构建可靠的开发环境。
+- **Backend** · 关注 Go 服务端开发、数据库、缓存与服务端工程实践。
+- **Engineering** · 使用 Linux、Git 和 Docker，在实践中提升工程能力。
+- **Other interests** · 计算机视觉、ROS 2 与机器人感知。
 
 > Keep learning, keep building. Every small step matters.
 
@@ -29,25 +24,17 @@
 <table>
   <tr>
     <td><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,spring,mysql,redis&theme=light" height="42" alt="Java, Spring, MySQL, Redis" /></td>
+    <td><img src="https://skillicons.dev/icons?i=go,mysql,redis&amp;theme=light" height="42" alt="Go, MySQL, Redis" /></td>
+  </tr>
+  <tr>
+    <td><b>Engineering</b></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,git,docker&amp;theme=light" height="42" alt="Linux, Git, Docker" /></td>
   </tr>
   <tr>
     <td><b>Vision &amp; Robotics</b></td>
-    <td><img src="https://skillicons.dev/icons?i=cpp,python,opencv,ros&theme=light" height="42" alt="C++, Python, OpenCV, ROS" /></td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=linux,git,docker&theme=light" height="42" alt="Linux, Git, Docker" /></td>
+    <td><img src="https://skillicons.dev/icons?i=cpp,python,opencv,ros&amp;theme=light" height="42" alt="C++, Python, OpenCV, ROS" /></td>
   </tr>
 </table>
-
-## 🌸 Projects & repositories
-
-| Repository | Description |
-| :--- | :--- |
-| [**Vision_Arena_2025**](https://github.com/zjzl120/Vision_Arena_2025) | ROS 2 视觉竞赛裁判系统、摄像头仿真与评分环境。 |
-| [**Ruyu-Blog**](https://github.com/zjzl120/Ruyu-Blog) | Spring Boot 3 + Vue 3 博客系统的学习与参考仓库。 |
-| [**Firefly**](https://github.com/zjzl120/Firefly) | Astro 静态博客主题的学习与参考仓库。 |
 
 ## 🐚 GitHub activity
 
